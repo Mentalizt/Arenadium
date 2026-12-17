@@ -1,0 +1,6 @@
+{
+  "name": "Stadion 3D",
+  "description": "45 derece kamera açılı, stadyumla çevrili 3D arena koşu ve atılma oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

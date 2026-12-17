@@ -1,0 +1,458 @@
+{
+  "version": 2,
+  "generation": 3562,
+  "totalMatches": 8477,
+  "championWins": 1523,
+  "challengerWins": 1269,
+  "draws": 5685,
+  "avgWinDurationSec": 23.95,
+  "avgReward": 0.632,
+  "lastEpisodeReward": 2.772,
+  "totalRlUpdates": 257692,
+  "championWeights": {
+    "platformPriority": 1.956,
+    "trapPriority": 1.888,
+    "bombPriority": 1.811,
+    "forwardBias": 1.8,
+    "trapAggression": 1.666,
+    "dashAggression": 1.8,
+    "hazardCaution": 1.001,
+    "explorationEpsilon": 0.05,
+    "kindBias": {
+      "flat_4x4": 1.158,
+      "flat_2x6": 1.393,
+      "sticky_4x4": 0.251,
+      "ice_4x4": 0.879,
+      "moving_2x2": 0.756,
+      "fragile_4x4": 0.344,
+      "launcher_4x4": 0.267,
+      "spike_4x4": 0.498,
+      "spinner_4x4": 0.5,
+      "barbed_4x4": 0.594,
+      "fire_1x1": 0.658,
+      "crossbow_1x1": 0.459,
+      "mine_1x1": 0.23,
+      "wall_air": 0.51,
+      "fan_wall": 0.52,
+      "teleporter_1x1": 0.251,
+      "blackhole_1x1": 0.066,
+      "bot_16x24": 0.462,
+      "bomb_4x6": 0.325
+    },
+    "qTable": {
+      "draft:need_bridge:teleporter_1x1": 4.5909,
+      "draft_cat:need_bridge:special": 0.2954,
+      "draft:need_bridge:flat_2x6": 4.8188,
+      "draft_cat:need_bridge:platform": 0.259,
+      "draft:need_bridge:launcher_4x4": 4.9698,
+      "draft:need_bridge:fan_wall": 4.8182,
+      "draft:need_bridge:crossbow_1x1": 4.8752,
+      "draft_cat:need_bridge:trap": 0.2224,
+      "draft:need_bridge:moving_2x2": 4.7523,
+      "draft:need_bridge:spike_4x4": 4.7589,
+      "draft:need_bridge:fire_1x1": 4.675,
+      "draft:need_bridge:flat_4x4": 4.8193,
+      "draft:need_bridge:bomb_4x6": 4.7785,
+      "draft:need_bridge:sticky_4x4": 4.7803,
+      "draft:need_bridge:fragile_4x4": 4.7037,
+      "move:forward:walk": 2.4357,
+      "move:gap:dash": 1.8794,
+      "move:hazard:wait": 1.4365,
+      "draft:need_bridge:bot_16x24": 4.7148,
+      "draft:need_bridge:blackhole_1x1": 0.3531,
+      "draft:need_bridge:wall_air": 4.7812,
+      "draft:need_bridge:mine_1x1": 4.6597,
+      "draft:need_bridge:ice_4x4": 4.9983,
+      "draft:need_bridge:barbed_4x4": 4.7626,
+      "draft:need_bridge:spinner_4x4": 4.9045,
+      "draft:near_goal:sticky_4x4": 5,
+      "draft_cat:near_goal:platform": 1.1834,
+      "draft:near_goal:moving_2x2": 5,
+      "draft:near_goal:spinner_4x4": 5,
+      "draft_cat:near_goal:trap": 1.2212,
+      "draft:near_goal:ice_4x4": 5,
+      "draft:near_goal:fire_1x1": 5,
+      "draft:mid_bridge:moving_2x2": 5,
+      "draft_cat:mid_bridge:platform": 0.7906,
+      "draft:mid_bridge:fragile_4x4": 2.221,
+      "draft:near_goal:flat_2x6": 5,
+      "draft:mid_bridge:flat_4x4": 5,
+      "draft:mid_bridge:sticky_4x4": 2.3112,
+      "draft:mid_bridge:spike_4x4": 2.6558,
+      "draft_cat:mid_bridge:trap": 0.8316,
+      "draft:mid_bridge:flat_2x6": 4.2933,
+      "draft:near_goal:bomb_4x6": 5,
+      "draft_cat:near_goal:special": 1.2231,
+      "draft:near_goal:flat_4x4": 5,
+      "draft:mid_bridge:bomb_4x6": 4.0241,
+      "draft_cat:mid_bridge:special": 0.7524,
+      "draft:near_goal:fragile_4x4": 5,
+      "draft:near_goal:mine_1x1": 5,
+      "draft:near_goal:crossbow_1x1": 5,
+      "draft:near_goal:bot_16x24": 5,
+      "draft:near_goal:launcher_4x4": 5,
+      "draft:near_goal:wall_air": 5,
+      "draft:mid_bridge:blackhole_1x1": -0.6379,
+      "draft:mid_bridge:fan_wall": 2.1645,
+      "draft:mid_bridge:ice_4x4": 4.8041,
+      "draft:near_goal:spike_4x4": 5,
+      "draft:near_goal:blackhole_1x1": 0.5084,
+      "draft:mid_bridge:crossbow_1x1": 4.3753,
+      "draft:near_goal:barbed_4x4": 5,
+      "draft:mid_bridge:launcher_4x4": 3.7487,
+      "draft:near_goal:fan_wall": 5,
+      "draft:mid_bridge:barbed_4x4": 1.8195,
+      "draft:mid_bridge:teleporter_1x1": 1.0364,
+      "draft:mid_bridge:fire_1x1": 4.9983,
+      "draft:near_goal:teleporter_1x1": 4.9999,
+      "draft:mid_bridge:mine_1x1": 3.3879,
+      "draft:mid_bridge:spinner_4x4": 3.6739,
+      "draft:mid_bridge:bot_16x24": 0.4579,
+      "draft:mid_bridge:wall_air": 3.2421,
+      "move:forward:sprint": 1.7758,
+      "move:ice:brake": 0.044
+    }
+  },
+  "challengerWeights": {
+    "platformPriority": 1.811,
+    "trapPriority": 1.774,
+    "bombPriority": 1.954,
+    "forwardBias": 1.8,
+    "trapAggression": 1.629,
+    "dashAggression": 1.702,
+    "hazardCaution": 0.894,
+    "explorationEpsilon": 0.08,
+    "kindBias": {
+      "flat_4x4": 1.081,
+      "flat_2x6": 1.427,
+      "sticky_4x4": 0.257,
+      "ice_4x4": 0.9,
+      "moving_2x2": 0.775,
+      "fragile_4x4": 0.352,
+      "launcher_4x4": 0.127,
+      "spike_4x4": 0.51,
+      "spinner_4x4": 0.512,
+      "barbed_4x4": 0.505,
+      "fire_1x1": 0.674,
+      "crossbow_1x1": 0.366,
+      "mine_1x1": 0.235,
+      "wall_air": 0.522,
+      "fan_wall": 0.427,
+      "teleporter_1x1": 0.301,
+      "blackhole_1x1": 0.068,
+      "bot_16x24": 0.474,
+      "bomb_4x6": 0.333
+    },
+    "qTable": {
+      "draft:need_bridge:teleporter_1x1": 4.5909,
+      "draft_cat:need_bridge:special": 0.2954,
+      "draft:need_bridge:flat_2x6": 4.8188,
+      "draft_cat:need_bridge:platform": 0.259,
+      "draft:need_bridge:launcher_4x4": 4.9698,
+      "draft:need_bridge:fan_wall": 4.8182,
+      "draft:need_bridge:crossbow_1x1": 4.8752,
+      "draft_cat:need_bridge:trap": 0.2224,
+      "draft:need_bridge:moving_2x2": 4.7523,
+      "draft:need_bridge:spike_4x4": 4.7589,
+      "draft:need_bridge:fire_1x1": 4.675,
+      "draft:need_bridge:flat_4x4": 4.8193,
+      "draft:need_bridge:bomb_4x6": 4.7785,
+      "draft:need_bridge:sticky_4x4": 4.7803,
+      "draft:need_bridge:fragile_4x4": 4.7037,
+      "move:forward:walk": 2.4357,
+      "move:gap:dash": 1.8794,
+      "move:hazard:wait": 1.4365,
+      "draft:need_bridge:bot_16x24": 4.7148,
+      "draft:need_bridge:blackhole_1x1": 0.3531,
+      "draft:need_bridge:wall_air": 4.7812,
+      "draft:need_bridge:mine_1x1": 4.6597,
+      "draft:need_bridge:ice_4x4": 4.9983,
+      "draft:need_bridge:barbed_4x4": 4.7626,
+      "draft:need_bridge:spinner_4x4": 4.9045,
+      "draft:near_goal:sticky_4x4": 5,
+      "draft_cat:near_goal:platform": 1.1834,
+      "draft:near_goal:moving_2x2": 5,
+      "draft:near_goal:spinner_4x4": 5,
+      "draft_cat:near_goal:trap": 1.2212,
+      "draft:near_goal:ice_4x4": 5,
+      "draft:near_goal:fire_1x1": 5,
+      "draft:mid_bridge:moving_2x2": 5,
+      "draft_cat:mid_bridge:platform": 0.7906,
+      "draft:mid_bridge:fragile_4x4": 2.221,
+      "draft:near_goal:flat_2x6": 5,
+      "draft:mid_bridge:flat_4x4": 5,
+      "draft:mid_bridge:sticky_4x4": 2.3112,
+      "draft:mid_bridge:spike_4x4": 2.6558,
+      "draft_cat:mid_bridge:trap": 0.8316,
+      "draft:mid_bridge:flat_2x6": 4.2933,
+      "draft:near_goal:bomb_4x6": 5,
+      "draft_cat:near_goal:special": 1.2231,
+      "draft:near_goal:flat_4x4": 5,
+      "draft:mid_bridge:bomb_4x6": 4.0241,
+      "draft_cat:mid_bridge:special": 0.7524,
+      "draft:near_goal:fragile_4x4": 5,
+      "draft:near_goal:mine_1x1": 5,
+      "draft:near_goal:crossbow_1x1": 5,
+      "draft:near_goal:bot_16x24": 5,
+      "draft:near_goal:launcher_4x4": 5,
+      "draft:near_goal:wall_air": 5,
+      "draft:mid_bridge:blackhole_1x1": -0.6379,
+      "draft:mid_bridge:fan_wall": 2.1645,
+      "draft:mid_bridge:ice_4x4": 4.8041,
+      "draft:near_goal:spike_4x4": 5,
+      "draft:near_goal:blackhole_1x1": 0.5084,
+      "draft:mid_bridge:crossbow_1x1": 4.3753,
+      "draft:near_goal:barbed_4x4": 5,
+      "draft:mid_bridge:launcher_4x4": 3.7487,
+      "draft:near_goal:fan_wall": 5,
+      "draft:mid_bridge:barbed_4x4": 1.8195,
+      "draft:mid_bridge:teleporter_1x1": 1.0364,
+      "draft:mid_bridge:fire_1x1": 4.9983,
+      "draft:near_goal:teleporter_1x1": 4.9999,
+      "draft:mid_bridge:mine_1x1": 3.3879,
+      "draft:mid_bridge:spinner_4x4": 3.6739,
+      "draft:mid_bridge:bot_16x24": 0.4579,
+      "draft:mid_bridge:wall_air": 3.2421,
+      "move:forward:sprint": 1.7758,
+      "move:ice:brake": 0.044
+    }
+  },
+  "deathStats": {
+    "water": 27814,
+    "spike": 6584,
+    "spinner": 4690,
+    "barbed": 1232,
+    "fire": 18289,
+    "crossbow": 4468,
+    "mine": 18172,
+    "bomb": 0,
+    "blackhole": 173
+  },
+  "cardStats": {
+    "flat_4x4": {
+      "picks": 13611,
+      "wins": 1927
+    },
+    "flat_2x6": {
+      "picks": 13331,
+      "wins": 1942
+    },
+    "sticky_4x4": {
+      "picks": 7663,
+      "wins": 1088
+    },
+    "ice_4x4": {
+      "picks": 8992,
+      "wins": 1420
+    },
+    "moving_2x2": {
+      "picks": 12532,
+      "wins": 1876
+    },
+    "fragile_4x4": {
+      "picks": 8724,
+      "wins": 1474
+    },
+    "launcher_4x4": {
+      "picks": 4194,
+      "wins": 753
+    },
+    "spike_4x4": {
+      "picks": 6192,
+      "wins": 893
+    },
+    "spinner_4x4": {
+      "picks": 5704,
+      "wins": 837
+    },
+    "barbed_4x4": {
+      "picks": 3641,
+      "wins": 224
+    },
+    "fire_1x1": {
+      "picks": 4490,
+      "wins": 303
+    },
+    "crossbow_1x1": {
+      "picks": 5926,
+      "wins": 711
+    },
+    "mine_1x1": {
+      "picks": 5957,
+      "wins": 637
+    },
+    "wall_air": {
+      "picks": 2759,
+      "wins": 272
+    },
+    "fan_wall": {
+      "picks": 1791,
+      "wins": 159
+    },
+    "teleporter_1x1": {
+      "picks": 1777,
+      "wins": 264
+    },
+    "blackhole_1x1": {
+      "picks": 893,
+      "wins": 54
+    },
+    "bot_16x24": {
+      "picks": 1709,
+      "wins": 173
+    },
+    "bomb_4x6": {
+      "picks": 5334,
+      "wins": 843
+    }
+  },
+  "recentHistory": [
+    {
+      "generation": 3560,
+      "winner": "draw",
+      "durationSec": 10,
+      "adoptedChallenger": false,
+      "reward": 2.772
+    },
+    {
+      "generation": 3560,
+      "winner": "draw",
+      "durationSec": 10,
+      "adoptedChallenger": false,
+      "reward": 2.772
+    },
+    {
+      "generation": 3560,
+      "winner": "draw",
+      "durationSec": 10,
+      "adoptedChallenger": false,
+      "reward": 2.772
+    },
+    {
+      "generation": 3560,
+      "winner": "draw",
+      "durationSec": 10,
+      "adoptedChallenger": false,
+      "reward": 0.044
+    },
+    {
+      "generation": 3560,
+      "winner": "draw",
+      "durationSec": 10,
+      "adoptedChallenger": false,
+      "reward": 0.974
+    },
+    {
+      "generation": 3560,
+      "winner": "draw",
+      "durationSec": 10,
+      "adoptedChallenger": false,
+      "reward": 2.772
+    },
+    {
+      "generation": 3560,
+      "winner": "draw",
+      "durationSec": 10,
+      "adoptedChallenger": false,
+      "reward": 2.772
+    },
+    {
+      "generation": 3560,
+      "winner": "draw",
+      "durationSec": 10,
+      "adoptedChallenger": false,
+      "reward": 2.772
+    },
+    {
+      "generation": 3560,
+      "winner": "draw",
+      "durationSec": 10,
+      "adoptedChallenger": false,
+      "reward": 2.772
+    },
+    {
+      "generation": 3560,
+      "winner": "draw",
+      "durationSec": 10,
+      "adoptedChallenger": false,
+      "reward": 2.772
+    },
+    {
+      "generation": 3560,
+      "winner": "draw",
+      "durationSec": 10,
+      "adoptedChallenger": false,
+      "reward": 0.044
+    },
+    {
+      "generation": 3561,
+      "winner": "draw",
+      "durationSec": 10,
+      "adoptedChallenger": true,
+      "reward": 0.478
+    },
+    {
+      "generation": 3562,
+      "winner": "draw",
+      "durationSec": 10,
+      "adoptedChallenger": true,
+      "reward": 1.036
+    },
+    {
+      "generation": 3562,
+      "winner": "draw",
+      "durationSec": 10,
+      "adoptedChallenger": false,
+      "reward": 2.772
+    },
+    {
+      "generation": 3562,
+      "winner": "draw",
+      "durationSec": 10,
+      "adoptedChallenger": false,
+      "reward": 2.772
+    },
+    {
+      "generation": 3562,
+      "winner": "draw",
+      "durationSec": 10,
+      "adoptedChallenger": false,
+      "reward": 2.772
+    }
+  ],
+  "updatedAtIso": "2026-12-17T14:30:22.821Z",
+  "summary": {
+    "topCards": [
+      {
+        "kind": "flat_2x6",
+        "name": "Uzun Köprü",
+        "bias": 1.39,
+        "winRatePct": 15
+      },
+      {
+        "kind": "flat_4x4",
+        "name": "Düz Blok",
+        "bias": 1.16,
+        "winRatePct": 14
+      },
+      {
+        "kind": "ice_4x4",
+        "name": "Kayan Blok",
+        "bias": 0.88,
+        "winRatePct": 16
+      }
+    ],
+    "avoidedCard": null,
+    "totalDeaths": 81422,
+    "waterDeathPct": 34,
+    "trapDeathPct": 66,
+    "champWinPct": 55,
+    "explorationPct": 5,
+    "knowledgePct": 95,
+    "qEntriesCount": 71,
+    "insights": [
+      "RL Bilgi %95 (ε=%5, 71 Q-durumu, ort. ödül +0.63).",
+      "Ödül sinyaliyle köprü kurma ve güvenli ilerlemeyi keşfetti (1.96x)."
+    ]
+  }
+}

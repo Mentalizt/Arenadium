@@ -1,0 +1,1126 @@
+{
+  "version": 3,
+  "generation": 43,
+  "totalMatches": 113,
+  "championWins": 7,
+  "challengerWins": 5,
+  "draws": 101,
+  "avgWinDurationSec": 7.34,
+  "avgProgressMeters": 22.96,
+  "avgBaselineReturn": 0.843,
+  "lastMatchReturn": 4.5,
+  "totalPolicyUpdates": 7386,
+  "champion": {
+    "epsilon": 0.05,
+    "draftValues": {
+      "opening": {
+        "launcher_4x4": -0.1064,
+        "bomb_4x6": 0.0172,
+        "fan_wall": -0.1171,
+        "moving_2x2": -0.075,
+        "mine_1x1": 0.0195,
+        "spike_4x4": -0.0109,
+        "flat_4x4": 0.006,
+        "ice_4x4": 0.4151,
+        "flat_2x6": 0.5359,
+        "wall_air": 0.0973,
+        "spinner_4x4": -0.0109,
+        "fragile_4x4": -0.1253,
+        "barbed_4x4": -0.0101,
+        "blackhole_1x1": 0.0316,
+        "sticky_4x4": 0.0048,
+        "teleporter_1x1": -0.0352,
+        "bot_16x24": 0.0678,
+        "crossbow_1x1": 0.0006,
+        "fire_1x1": -0.1675
+      },
+      "mid_race": {
+        "flat_2x6": 0.1958,
+        "flat_4x4": 0.1266,
+        "moving_2x2": 0.3304,
+        "fragile_4x4": 0.1873,
+        "ice_4x4": 0.1307,
+        "launcher_4x4": 0.0408
+      },
+      "goal_push": {
+        "flat_2x6": 0.4567,
+        "spinner_4x4": 0.2364,
+        "flat_4x4": 0.1919,
+        "teleporter_1x1": 0.1919,
+        "spike_4x4": 0.1218,
+        "moving_2x2": 0.3201,
+        "fire_1x1": 0.2068,
+        "fan_wall": 0.2068,
+        "ice_4x4": 0.1009,
+        "bomb_4x6": 0.0621,
+        "blackhole_1x1": 0.0213,
+        "sticky_4x4": 0.0203,
+        "mine_1x1": 0.3803,
+        "barbed_4x4": 0.08
+      },
+      "blocked_lane": {
+        "ice_4x4": 0.2323,
+        "flat_4x4": 0.0442,
+        "fragile_4x4": -0.0923,
+        "mine_1x1": -0.0048,
+        "fire_1x1": 0.0267,
+        "blackhole_1x1": 0.0185,
+        "wall_air": 0.0799,
+        "flat_2x6": 0.2647,
+        "barbed_4x4": 0.2938,
+        "bot_16x24": 0.1014,
+        "sticky_4x4": 0.1223,
+        "spinner_4x4": -0.0752,
+        "launcher_4x4": -0.1388,
+        "crossbow_1x1": -0.1393,
+        "teleporter_1x1": -0.0379,
+        "spike_4x4": -0.0523,
+        "moving_2x2": -0.0915,
+        "fan_wall": 0.2155
+      },
+      "under_trap_pressure": {
+        "sticky_4x4": 0.0627,
+        "bot_16x24": -0.239,
+        "bomb_4x6": 0.3344,
+        "blackhole_1x1": -0.3522,
+        "flat_2x6": -0.5493,
+        "flat_4x4": 0.5759,
+        "fragile_4x4": 0.467,
+        "barbed_4x4": 0.2775,
+        "ice_4x4": 0.1439,
+        "moving_2x2": 1.3458,
+        "crossbow_1x1": -0.4177,
+        "wall_air": -0.5683,
+        "fan_wall": 0.3622,
+        "fire_1x1": 0.3007,
+        "teleporter_1x1": -0.0313,
+        "mine_1x1": 1.3259,
+        "launcher_4x4": 0.8679,
+        "spinner_4x4": 0.6695,
+        "spike_4x4": 0.0979
+      }
+    },
+    "draftRoleLogits": {
+      "pick1_bridge": 2.5,
+      "pick1_utility": 1.8692,
+      "pick2_trap": -0.1781,
+      "pick2_bridge": 1.0747,
+      "pick_bomb": 0.1408
+    },
+    "placementTactics": {
+      "dash_gap": -0.3219,
+      "safe_close": -0.2212,
+      "flank_lateral": 0.0039,
+      "enemy_tip": 0.1264,
+      "center_choke": 0.1437,
+      "goal_defense": -0.2687
+    },
+    "moveLogits": {
+      "open_bridge": {
+        "sprint": -1.4632,
+        "steady_walk": 2.9612
+      },
+      "gap_edge": {
+        "dash_across": -1.6458,
+        "cautious_hold": 0.9395
+      },
+      "ice_surface": {
+        "control_brake": 2.8493,
+        "fast_slide": -1.0015
+      },
+      "timed_hazard": {
+        "wait_window": 2.7917,
+        "rush_through": 1.1349
+      },
+      "moving_deck": {
+        "center_ride_dash": 0.4887,
+        "early_jump": -0.2524
+      },
+      "threat_dodge": {
+        "dash_evade": -0.1574,
+        "sidestep_evade": 0.1016
+      }
+    },
+    "stateCriticValues": {
+      "move_global": 0.7806,
+      "draft_under_trap_pressure": 3.5736,
+      "draft_opening": 1.0576,
+      "draft_blocked_lane": 1.7064,
+      "draft_mid_race": 1.4212,
+      "draft_goal_push": 4
+    }
+  },
+  "challenger": {
+    "epsilon": 0.08,
+    "draftValues": {
+      "opening": {
+        "launcher_4x4": -0.1064,
+        "bomb_4x6": 0.0172,
+        "fan_wall": -0.1171,
+        "moving_2x2": -0.075,
+        "mine_1x1": 0.0195,
+        "spike_4x4": -0.0109,
+        "flat_4x4": 0.006,
+        "ice_4x4": 0.4151,
+        "flat_2x6": 0.5359,
+        "wall_air": 0.0973,
+        "spinner_4x4": -0.0109,
+        "fragile_4x4": -0.1253,
+        "barbed_4x4": -0.0101,
+        "blackhole_1x1": 0.0316,
+        "sticky_4x4": 0.0048,
+        "teleporter_1x1": -0.0352,
+        "bot_16x24": 0.0678,
+        "crossbow_1x1": 0.0006,
+        "fire_1x1": -0.1675
+      },
+      "mid_race": {
+        "flat_2x6": 0.1958,
+        "flat_4x4": 0.1266,
+        "moving_2x2": 0.3304,
+        "fragile_4x4": 0.1873,
+        "ice_4x4": 0.1307,
+        "launcher_4x4": 0.0408
+      },
+      "goal_push": {
+        "flat_2x6": 0.4567,
+        "spinner_4x4": 0.2364,
+        "flat_4x4": 0.1919,
+        "teleporter_1x1": 0.1919,
+        "spike_4x4": 0.1218,
+        "moving_2x2": 0.3201,
+        "fire_1x1": 0.2068,
+        "fan_wall": 0.2068,
+        "ice_4x4": 0.1009,
+        "bomb_4x6": 0.0621,
+        "blackhole_1x1": 0.0213,
+        "sticky_4x4": 0.0203,
+        "mine_1x1": 0.3803,
+        "barbed_4x4": 0.08
+      },
+      "blocked_lane": {
+        "ice_4x4": 0.2323,
+        "flat_4x4": 0.0442,
+        "fragile_4x4": -0.0923,
+        "mine_1x1": -0.0048,
+        "fire_1x1": 0.0267,
+        "blackhole_1x1": 0.0185,
+        "wall_air": 0.0799,
+        "flat_2x6": 0.2647,
+        "barbed_4x4": 0.2938,
+        "bot_16x24": 0.1014,
+        "sticky_4x4": 0.1223,
+        "spinner_4x4": -0.0752,
+        "launcher_4x4": -0.1388,
+        "crossbow_1x1": -0.1393,
+        "teleporter_1x1": -0.0379,
+        "spike_4x4": -0.0523,
+        "moving_2x2": -0.0915,
+        "fan_wall": 0.2155
+      },
+      "under_trap_pressure": {
+        "sticky_4x4": 0.0627,
+        "bot_16x24": -0.239,
+        "bomb_4x6": 0.3344,
+        "blackhole_1x1": -0.3522,
+        "flat_2x6": -0.5493,
+        "flat_4x4": 0.5759,
+        "fragile_4x4": 0.467,
+        "barbed_4x4": 0.2775,
+        "ice_4x4": 0.1439,
+        "moving_2x2": 1.3458,
+        "crossbow_1x1": -0.4177,
+        "wall_air": -0.5683,
+        "fan_wall": 0.3622,
+        "fire_1x1": 0.3007,
+        "teleporter_1x1": -0.0313,
+        "mine_1x1": 1.3259,
+        "launcher_4x4": 0.8679,
+        "spinner_4x4": 0.6695,
+        "spike_4x4": 0.0979
+      }
+    },
+    "draftRoleLogits": {
+      "pick1_bridge": 2.3839,
+      "pick1_utility": 2.0208,
+      "pick2_trap": -0.2589,
+      "pick2_bridge": 1.2001,
+      "pick_bomb": 0.2255
+    },
+    "placementTactics": {
+      "dash_gap": -0.4233,
+      "safe_close": -0.0707,
+      "flank_lateral": -0.0901,
+      "enemy_tip": -0.0071,
+      "center_choke": 0.0161,
+      "goal_defense": -0.2072
+    },
+    "moveLogits": {
+      "open_bridge": {
+        "sprint": -1.3351,
+        "steady_walk": 3
+      },
+      "gap_edge": {
+        "dash_across": -1.6276,
+        "cautious_hold": 0.818
+      },
+      "ice_surface": {
+        "control_brake": 2.8257,
+        "fast_slide": -0.9744
+      },
+      "timed_hazard": {
+        "wait_window": 2.7834,
+        "rush_through": 1.1796
+      },
+      "moving_deck": {
+        "center_ride_dash": 0.5268,
+        "early_jump": -0.364
+      },
+      "threat_dodge": {
+        "dash_evade": -0.1336,
+        "sidestep_evade": 0.2394
+      }
+    },
+    "stateCriticValues": {
+      "move_global": 0.7806,
+      "draft_under_trap_pressure": 3.5736,
+      "draft_opening": 1.0576,
+      "draft_blocked_lane": 1.7064,
+      "draft_mid_race": 1.4212,
+      "draft_goal_push": 4
+    }
+  },
+  "hallOfFame": [
+    {
+      "epsilon": 0.05,
+      "draftValues": {
+        "opening": {
+          "launcher_4x4": -0.1139,
+          "bomb_4x6": 0.1639,
+          "fan_wall": -0.1255,
+          "moving_2x2": -0.0129,
+          "mine_1x1": 0.0213,
+          "spike_4x4": -0.0016,
+          "flat_4x4": 0.059,
+          "ice_4x4": 0.1351,
+          "flat_2x6": 0.1984,
+          "wall_air": 0.1416,
+          "spinner_4x4": -0.012,
+          "fragile_4x4": -0.0689,
+          "barbed_4x4": -0.0112,
+          "blackhole_1x1": 0.0341,
+          "sticky_4x4": 0.0048,
+          "teleporter_1x1": -0.0376,
+          "bot_16x24": 0.0727,
+          "crossbow_1x1": 0.0006,
+          "fire_1x1": -0.0767
+        },
+        "mid_race": {
+          "flat_2x6": 0.2099,
+          "flat_4x4": 0.1358,
+          "moving_2x2": 0.3538,
+          "fragile_4x4": 0.2006,
+          "ice_4x4": 0.1402,
+          "launcher_4x4": 0.0432
+        },
+        "goal_push": {
+          "flat_2x6": 0.4037,
+          "spinner_4x4": 0.2534,
+          "flat_4x4": 0.2054,
+          "teleporter_1x1": 0.2054,
+          "spike_4x4": 0.1304,
+          "moving_2x2": 0.3429,
+          "fire_1x1": 0.2213,
+          "fan_wall": 0.2213,
+          "ice_4x4": 0.1079,
+          "bomb_4x6": 0.0664,
+          "blackhole_1x1": 0.0231,
+          "sticky_4x4": 0.0223,
+          "mine_1x1": 0.4076
+        },
+        "blocked_lane": {
+          "ice_4x4": 0.249,
+          "flat_4x4": 0.0226,
+          "fragile_4x4": -0.1118,
+          "mine_1x1": -0.0048,
+          "fire_1x1": 0.0394,
+          "blackhole_1x1": 0.0202,
+          "wall_air": 0.0858,
+          "flat_2x6": 0.2838,
+          "barbed_4x4": 0.3151,
+          "bot_16x24": 0.1085,
+          "sticky_4x4": 0.1393,
+          "spinner_4x4": -0.0803,
+          "launcher_4x4": -0.149,
+          "crossbow_1x1": -0.1495,
+          "teleporter_1x1": -0.0404,
+          "spike_4x4": -0.078,
+          "moving_2x2": -0.107,
+          "fan_wall": 0.2308
+        },
+        "under_trap_pressure": {
+          "sticky_4x4": 0.067,
+          "bot_16x24": -0.256,
+          "bomb_4x6": 0.2914,
+          "blackhole_1x1": -0.3775,
+          "flat_2x6": -0.5886,
+          "flat_4x4": 0.6765,
+          "fragile_4x4": 0.38,
+          "barbed_4x4": 0.2977,
+          "ice_4x4": 0.1543,
+          "moving_2x2": 1.2782,
+          "crossbow_1x1": -0.4476,
+          "wall_air": -0.43,
+          "fan_wall": 0.3219,
+          "fire_1x1": 0.1883,
+          "teleporter_1x1": -0.0338,
+          "mine_1x1": 1.4208,
+          "launcher_4x4": 0.9302,
+          "spinner_4x4": 0.6593,
+          "spike_4x4": -0.1099
+        }
+      },
+      "draftRoleLogits": {
+        "pick1_bridge": 2.4082,
+        "pick1_utility": 1.9316,
+        "pick2_trap": -0.1466,
+        "pick2_bridge": 0.997,
+        "pick_bomb": 0.1564
+      },
+      "placementTactics": {
+        "dash_gap": -0.3328,
+        "safe_close": -0.2883,
+        "flank_lateral": -0.0018,
+        "enemy_tip": 0.1274,
+        "center_choke": 0.1289,
+        "goal_defense": -0.2021
+      },
+      "moveLogits": {
+        "open_bridge": {
+          "sprint": -1.0898,
+          "steady_walk": 2.7141
+        },
+        "gap_edge": {
+          "dash_across": -1.006,
+          "cautious_hold": 0.489
+        },
+        "ice_surface": {
+          "control_brake": 2.859,
+          "fast_slide": -0.8302
+        },
+        "timed_hazard": {
+          "wait_window": 2.9472,
+          "rush_through": 1.0972
+        },
+        "moving_deck": {
+          "center_ride_dash": 0.1797,
+          "early_jump": -0.2065
+        },
+        "threat_dodge": {
+          "dash_evade": -0.0476,
+          "sidestep_evade": 0.096
+        }
+      },
+      "stateCriticValues": {
+        "move_global": 1.0986,
+        "draft_under_trap_pressure": 4,
+        "draft_opening": 0.7166,
+        "draft_blocked_lane": 1.6223,
+        "draft_mid_race": 1.4212,
+        "draft_goal_push": 4
+      }
+    },
+    {
+      "epsilon": 0.05,
+      "draftValues": {
+        "opening": {
+          "launcher_4x4": -0.1134,
+          "bomb_4x6": 0.1631,
+          "fan_wall": -0.1249,
+          "moving_2x2": -0.0128,
+          "mine_1x1": 0.0211,
+          "spike_4x4": -0.0016,
+          "flat_4x4": 0.0587,
+          "ice_4x4": 0.1344,
+          "flat_2x6": 0.1974,
+          "wall_air": 0.1409,
+          "spinner_4x4": -0.0119,
+          "fragile_4x4": -0.0685,
+          "barbed_4x4": -0.0111,
+          "blackhole_1x1": 0.034,
+          "sticky_4x4": 0.0048,
+          "teleporter_1x1": -0.0375,
+          "bot_16x24": 0.0723,
+          "crossbow_1x1": 0.0006,
+          "fire_1x1": -0.0763
+        },
+        "mid_race": {
+          "flat_2x6": 0.2088,
+          "flat_4x4": 0.1351,
+          "moving_2x2": 0.3521,
+          "fragile_4x4": 0.1996,
+          "ice_4x4": 0.1395,
+          "launcher_4x4": 0.0431
+        },
+        "goal_push": {
+          "flat_2x6": 0.4017,
+          "spinner_4x4": 0.2522,
+          "flat_4x4": 0.2044,
+          "teleporter_1x1": 0.2044,
+          "spike_4x4": 0.1298,
+          "moving_2x2": 0.3412,
+          "fire_1x1": 0.2202,
+          "fan_wall": 0.2202,
+          "ice_4x4": 0.1074,
+          "bomb_4x6": 0.0661,
+          "blackhole_1x1": 0.0229,
+          "sticky_4x4": 0.0221,
+          "mine_1x1": 0.4056
+        },
+        "blocked_lane": {
+          "ice_4x4": 0.2478,
+          "flat_4x4": 0.0481,
+          "fragile_4x4": -0.1113,
+          "mine_1x1": -0.0048,
+          "fire_1x1": 0.0382,
+          "blackhole_1x1": 0.02,
+          "wall_air": 0.0853,
+          "flat_2x6": 0.2824,
+          "barbed_4x4": 0.3135,
+          "bot_16x24": 0.108,
+          "sticky_4x4": 0.1386,
+          "spinner_4x4": -0.0799,
+          "launcher_4x4": -0.1482,
+          "crossbow_1x1": -0.1487,
+          "teleporter_1x1": -0.0403,
+          "spike_4x4": -0.0556,
+          "moving_2x2": -0.1077,
+          "fan_wall": 0.2297
+        },
+        "under_trap_pressure": {
+          "sticky_4x4": 0.0667,
+          "bot_16x24": -0.2548,
+          "bomb_4x6": 0.29,
+          "blackhole_1x1": -0.3756,
+          "flat_2x6": -0.5857,
+          "flat_4x4": 0.6732,
+          "fragile_4x4": 0.3781,
+          "barbed_4x4": 0.2962,
+          "ice_4x4": 0.1535,
+          "moving_2x2": 1.2719,
+          "crossbow_1x1": -0.4454,
+          "wall_air": -0.4279,
+          "fan_wall": 0.3203,
+          "fire_1x1": 0.1874,
+          "teleporter_1x1": -0.0336,
+          "mine_1x1": 1.4138,
+          "launcher_4x4": 0.9256,
+          "spinner_4x4": 0.6561,
+          "spike_4x4": -0.1094
+        }
+      },
+      "draftRoleLogits": {
+        "pick1_bridge": 2.4052,
+        "pick1_utility": 1.9107,
+        "pick2_trap": -0.1578,
+        "pick2_bridge": 0.9798,
+        "pick_bomb": 0.1949
+      },
+      "placementTactics": {
+        "dash_gap": -0.3008,
+        "safe_close": -0.2539,
+        "flank_lateral": -0.0211,
+        "enemy_tip": 0.1072,
+        "center_choke": 0.1033,
+        "goal_defense": -0.182
+      },
+      "moveLogits": {
+        "open_bridge": {
+          "sprint": -1.0807,
+          "steady_walk": 2.6594
+        },
+        "gap_edge": {
+          "dash_across": -1.1636,
+          "cautious_hold": 0.5426
+        },
+        "ice_surface": {
+          "control_brake": 2.89,
+          "fast_slide": -0.8195
+        },
+        "timed_hazard": {
+          "wait_window": 2.8139,
+          "rush_through": 1.165
+        },
+        "moving_deck": {
+          "center_ride_dash": 0.224,
+          "early_jump": -0.1767
+        },
+        "threat_dodge": {
+          "dash_evade": -0.0641,
+          "sidestep_evade": 0.1296
+        }
+      },
+      "stateCriticValues": {
+        "move_global": 1.0501,
+        "draft_under_trap_pressure": 4,
+        "draft_opening": 0.7166,
+        "draft_blocked_lane": 1.6967,
+        "draft_mid_race": 1.4212,
+        "draft_goal_push": 4
+      }
+    },
+    {
+      "epsilon": 0.05,
+      "draftValues": {
+        "opening": {
+          "launcher_4x4": -0.1112,
+          "bomb_4x6": 0.1598,
+          "fan_wall": -0.1224,
+          "moving_2x2": -0.0125,
+          "mine_1x1": 0.0205,
+          "spike_4x4": -0.0016,
+          "flat_4x4": 0.0574,
+          "ice_4x4": 0.1316,
+          "flat_2x6": 0.1935,
+          "wall_air": 0.1381,
+          "spinner_4x4": -0.0116,
+          "fragile_4x4": -0.0672,
+          "barbed_4x4": -0.0108,
+          "blackhole_1x1": 0.0332,
+          "sticky_4x4": 0.0048,
+          "teleporter_1x1": -0.0367,
+          "bot_16x24": 0.0709,
+          "crossbow_1x1": 0.0006,
+          "fire_1x1": -0.0749
+        },
+        "mid_race": {
+          "flat_2x6": 0.2047,
+          "flat_4x4": 0.1323,
+          "moving_2x2": 0.3452,
+          "fragile_4x4": 0.1957,
+          "ice_4x4": 0.1368,
+          "launcher_4x4": 0.0423
+        },
+        "goal_push": {
+          "flat_2x6": 0.3937,
+          "spinner_4x4": 0.2472,
+          "flat_4x4": 0.2006,
+          "teleporter_1x1": 0.2006,
+          "spike_4x4": 0.1273,
+          "moving_2x2": 0.3346,
+          "fire_1x1": 0.216,
+          "fan_wall": 0.216,
+          "ice_4x4": 0.1053,
+          "bomb_4x6": 0.0649,
+          "blackhole_1x1": 0.0224,
+          "sticky_4x4": 0.0215,
+          "mine_1x1": 0.3976
+        },
+        "blocked_lane": {
+          "ice_4x4": 0.2429,
+          "flat_4x4": 0.047,
+          "fragile_4x4": -0.0966,
+          "mine_1x1": -0.0048,
+          "fire_1x1": 0.028,
+          "blackhole_1x1": 0.0195,
+          "wall_air": 0.0837,
+          "flat_2x6": 0.2768,
+          "barbed_4x4": 0.3072,
+          "bot_16x24": 0.1058,
+          "sticky_4x4": 0.1278,
+          "spinner_4x4": -0.0785,
+          "launcher_4x4": -0.1452,
+          "crossbow_1x1": -0.1457,
+          "teleporter_1x1": -0.0395,
+          "spike_4x4": -0.0545,
+          "moving_2x2": -0.0948,
+          "fan_wall": 0.2253
+        },
+        "under_trap_pressure": {
+          "sticky_4x4": 0.0654,
+          "bot_16x24": -0.2498,
+          "bomb_4x6": 0.3494,
+          "blackhole_1x1": -0.3682,
+          "flat_2x6": -0.5742,
+          "flat_4x4": 0.6599,
+          "fragile_4x4": 0.4221,
+          "barbed_4x4": 0.2902,
+          "ice_4x4": 0.1505,
+          "moving_2x2": 1.3548,
+          "crossbow_1x1": -0.4367,
+          "wall_air": -0.3543,
+          "fan_wall": 0.3787,
+          "fire_1x1": 0.2485,
+          "teleporter_1x1": -0.0328,
+          "mine_1x1": 1.386,
+          "launcher_4x4": 0.9073,
+          "spinner_4x4": 0.6999,
+          "spike_4x4": -0.1072
+        }
+      },
+      "draftRoleLogits": {
+        "pick1_bridge": 2.4554,
+        "pick1_utility": 2.0148,
+        "pick2_trap": -0.1229,
+        "pick2_bridge": 0.9688,
+        "pick_bomb": 0.2204
+      },
+      "placementTactics": {
+        "dash_gap": -0.2824,
+        "safe_close": -0.2771,
+        "flank_lateral": -0.059,
+        "enemy_tip": 0.1416,
+        "center_choke": 0.0798,
+        "goal_defense": -0.1981
+      },
+      "moveLogits": {
+        "open_bridge": {
+          "sprint": -0.8551,
+          "steady_walk": 1.9628
+        },
+        "gap_edge": {
+          "dash_across": -2.9413,
+          "cautious_hold": 1.2993
+        },
+        "ice_surface": {
+          "control_brake": 2.9597,
+          "fast_slide": -0.8225
+        },
+        "timed_hazard": {
+          "wait_window": 2.2827,
+          "rush_through": 1.2949
+        },
+        "moving_deck": {
+          "center_ride_dash": 0.1944,
+          "early_jump": -0.1899
+        },
+        "threat_dodge": {
+          "dash_evade": -0.075,
+          "sidestep_evade": 0.1174
+        }
+      },
+      "stateCriticValues": {
+        "move_global": 0.6554,
+        "draft_under_trap_pressure": 4,
+        "draft_opening": 0.7166,
+        "draft_blocked_lane": 1.7086,
+        "draft_mid_race": 1.4212,
+        "draft_goal_push": 4
+      }
+    },
+    {
+      "epsilon": 0.05,
+      "draftValues": {
+        "opening": {
+          "launcher_4x4": -0.1084,
+          "bomb_4x6": 0.0924,
+          "fan_wall": -0.1192,
+          "moving_2x2": -0.0121,
+          "mine_1x1": 0.0199,
+          "spike_4x4": 0.0319,
+          "flat_4x4": 0.056,
+          "ice_4x4": 0.1283,
+          "flat_2x6": 0.2278,
+          "wall_air": 0.0992,
+          "spinner_4x4": -0.0112,
+          "fragile_4x4": -0.1276,
+          "barbed_4x4": -0.0104,
+          "blackhole_1x1": 0.0323,
+          "sticky_4x4": 0.0048,
+          "teleporter_1x1": -0.0358,
+          "bot_16x24": 0.069,
+          "crossbow_1x1": 0.0006,
+          "fire_1x1": -0.1707
+        },
+        "mid_race": {
+          "flat_2x6": 0.1996,
+          "flat_4x4": 0.1289,
+          "moving_2x2": 0.3366,
+          "fragile_4x4": 0.1908,
+          "ice_4x4": 0.1333,
+          "launcher_4x4": 0.0414
+        },
+        "goal_push": {
+          "flat_2x6": 0.3838,
+          "spinner_4x4": 0.2409,
+          "flat_4x4": 0.1956,
+          "teleporter_1x1": 0.1956,
+          "spike_4x4": 0.1241,
+          "moving_2x2": 0.3262,
+          "fire_1x1": 0.2107,
+          "fan_wall": 0.2107,
+          "ice_4x4": 0.1028,
+          "bomb_4x6": 0.0633,
+          "blackhole_1x1": 0.0218,
+          "sticky_4x4": 0.0208,
+          "mine_1x1": 0.3875
+        },
+        "blocked_lane": {
+          "ice_4x4": 0.2368,
+          "flat_4x4": 0.0451,
+          "fragile_4x4": -0.0941,
+          "mine_1x1": -0.0048,
+          "fire_1x1": 0.0272,
+          "blackhole_1x1": 0.0189,
+          "wall_air": 0.0814,
+          "flat_2x6": 0.2697,
+          "barbed_4x4": 0.2994,
+          "bot_16x24": 0.1033,
+          "sticky_4x4": 0.1246,
+          "spinner_4x4": -0.0766,
+          "launcher_4x4": -0.1414,
+          "crossbow_1x1": -0.1419,
+          "teleporter_1x1": -0.0386,
+          "spike_4x4": -0.0532,
+          "moving_2x2": -0.0932,
+          "fan_wall": 0.2196
+        },
+        "under_trap_pressure": {
+          "sticky_4x4": 0.0639,
+          "bot_16x24": -0.2435,
+          "bomb_4x6": 0.3406,
+          "blackhole_1x1": -0.3589,
+          "flat_2x6": -0.5597,
+          "flat_4x4": 0.4081,
+          "fragile_4x4": 0.4758,
+          "barbed_4x4": 0.2828,
+          "ice_4x4": 0.1467,
+          "moving_2x2": 1.3713,
+          "crossbow_1x1": -0.4256,
+          "wall_air": -0.5791,
+          "fan_wall": 0.3691,
+          "fire_1x1": 0.3064,
+          "teleporter_1x1": -0.0319,
+          "mine_1x1": 1.351,
+          "launcher_4x4": 0.8843,
+          "spinner_4x4": 0.6822,
+          "spike_4x4": -0.0538
+        }
+      },
+      "draftRoleLogits": {
+        "pick1_bridge": 2.3005,
+        "pick1_utility": 1.9221,
+        "pick2_trap": -0.2637,
+        "pick2_bridge": 0.9637,
+        "pick_bomb": 0.1753
+      },
+      "placementTactics": {
+        "dash_gap": -0.3031,
+        "safe_close": -0.2499,
+        "flank_lateral": -0.058,
+        "enemy_tip": 0.0998,
+        "center_choke": 0.0959,
+        "goal_defense": -0.2244
+      },
+      "moveLogits": {
+        "open_bridge": {
+          "sprint": -0.9965,
+          "steady_walk": 2.6216
+        },
+        "gap_edge": {
+          "dash_across": -2.5626,
+          "cautious_hold": 1.3097
+        },
+        "ice_surface": {
+          "control_brake": 2.8428,
+          "fast_slide": -0.9588
+        },
+        "timed_hazard": {
+          "wait_window": 2.7264,
+          "rush_through": 1.158
+        },
+        "moving_deck": {
+          "center_ride_dash": 0.34,
+          "early_jump": -0.1669
+        },
+        "threat_dodge": {
+          "dash_evade": -0.1046,
+          "sidestep_evade": 0.0449
+        }
+      },
+      "stateCriticValues": {
+        "move_global": 0.622,
+        "draft_under_trap_pressure": 3.2474,
+        "draft_opening": 0.5899,
+        "draft_blocked_lane": 1.7064,
+        "draft_mid_race": 1.4212,
+        "draft_goal_push": 4
+      }
+    }
+  ],
+  "deathStats": {
+    "water": 140,
+    "spike": 0,
+    "spinner": 0,
+    "barbed": 0,
+    "fire": 0,
+    "crossbow": 0,
+    "mine": 0,
+    "bomb": 0,
+    "blackhole": 0
+  },
+  "cardStats": {
+    "flat_4x4": {
+      "picks": 44,
+      "wins": 2
+    },
+    "flat_2x6": {
+      "picks": 46,
+      "wins": 4
+    },
+    "sticky_4x4": {
+      "picks": 18,
+      "wins": 0
+    },
+    "ice_4x4": {
+      "picks": 32,
+      "wins": 3
+    },
+    "moving_2x2": {
+      "picks": 46,
+      "wins": 1
+    },
+    "fragile_4x4": {
+      "picks": 25,
+      "wins": 1
+    },
+    "launcher_4x4": {
+      "picks": 23,
+      "wins": 3
+    },
+    "spike_4x4": {
+      "picks": 20,
+      "wins": 2
+    },
+    "spinner_4x4": {
+      "picks": 15,
+      "wins": 2
+    },
+    "barbed_4x4": {
+      "picks": 15,
+      "wins": 0
+    },
+    "fire_1x1": {
+      "picks": 22,
+      "wins": 1
+    },
+    "crossbow_1x1": {
+      "picks": 16,
+      "wins": 0
+    },
+    "mine_1x1": {
+      "picks": 24,
+      "wins": 4
+    },
+    "wall_air": {
+      "picks": 22,
+      "wins": 0
+    },
+    "fan_wall": {
+      "picks": 16,
+      "wins": 1
+    },
+    "teleporter_1x1": {
+      "picks": 10,
+      "wins": 0
+    },
+    "blackhole_1x1": {
+      "picks": 14,
+      "wins": 0
+    },
+    "bot_16x24": {
+      "picks": 16,
+      "wins": 0
+    },
+    "bomb_4x6": {
+      "picks": 28,
+      "wins": 0
+    }
+  },
+  "recentHistory": [
+    {
+      "generation": 37,
+      "winner": "draw",
+      "durationSec": 10,
+      "promotedChallenger": false,
+      "championReturn": 4.5,
+      "challengerReturn": 4.5,
+      "avgProgressMeters": 46
+    },
+    {
+      "generation": 37,
+      "winner": "draw",
+      "durationSec": 10,
+      "promotedChallenger": false,
+      "championReturn": 4.5,
+      "challengerReturn": 4.5,
+      "avgProgressMeters": 46
+    },
+    {
+      "generation": 37,
+      "winner": "draw",
+      "durationSec": 10,
+      "promotedChallenger": false,
+      "championReturn": 4.5,
+      "challengerReturn": 4.5,
+      "avgProgressMeters": 46
+    },
+    {
+      "generation": 37,
+      "winner": "draw",
+      "durationSec": 10,
+      "promotedChallenger": false,
+      "championReturn": 4.5,
+      "challengerReturn": 4.5,
+      "avgProgressMeters": 46
+    },
+    {
+      "generation": 38,
+      "winner": "challenger",
+      "durationSec": 9,
+      "promotedChallenger": true,
+      "championReturn": 4.25,
+      "challengerReturn": 7,
+      "avgProgressMeters": 46
+    },
+    {
+      "generation": 39,
+      "winner": "draw",
+      "durationSec": 10,
+      "promotedChallenger": true,
+      "championReturn": 1.61,
+      "challengerReturn": 1.917,
+      "avgProgressMeters": 19.09
+    },
+    {
+      "generation": 39,
+      "winner": "draw",
+      "durationSec": 10,
+      "promotedChallenger": false,
+      "championReturn": 4.455,
+      "challengerReturn": 4.455,
+      "avgProgressMeters": 46
+    },
+    {
+      "generation": 39,
+      "winner": "draw",
+      "durationSec": 10,
+      "promotedChallenger": false,
+      "championReturn": 4.455,
+      "challengerReturn": 4.41,
+      "avgProgressMeters": 46
+    },
+    {
+      "generation": 40,
+      "winner": "draw",
+      "durationSec": 10,
+      "promotedChallenger": true,
+      "championReturn": 1.61,
+      "challengerReturn": 1.806,
+      "avgProgressMeters": 19.2
+    },
+    {
+      "generation": 40,
+      "winner": "draw",
+      "durationSec": 10,
+      "promotedChallenger": false,
+      "championReturn": 4.455,
+      "challengerReturn": 4.41,
+      "avgProgressMeters": 46
+    },
+    {
+      "generation": 40,
+      "winner": "draw",
+      "durationSec": 10,
+      "promotedChallenger": false,
+      "championReturn": 0.1,
+      "challengerReturn": 0.1,
+      "avgProgressMeters": 2
+    },
+    {
+      "generation": 41,
+      "winner": "draw",
+      "durationSec": 10,
+      "promotedChallenger": true,
+      "championReturn": 0.8,
+      "challengerReturn": 1.11,
+      "avgProgressMeters": 11
+    },
+    {
+      "generation": 42,
+      "winner": "draw",
+      "durationSec": 10,
+      "promotedChallenger": true,
+      "championReturn": 0.755,
+      "challengerReturn": 1.7,
+      "avgProgressMeters": 13.5
+    },
+    {
+      "generation": 42,
+      "winner": "champion",
+      "durationSec": 8,
+      "promotedChallenger": false,
+      "championReturn": 3.3,
+      "challengerReturn": 0.557,
+      "avgProgressMeters": 9.04
+    },
+    {
+      "generation": 43,
+      "winner": "draw",
+      "durationSec": 10,
+      "promotedChallenger": true,
+      "championReturn": 0.6,
+      "challengerReturn": 1.3,
+      "avgProgressMeters": 10.5
+    },
+    {
+      "generation": 43,
+      "winner": "draw",
+      "durationSec": 10,
+      "promotedChallenger": false,
+      "championReturn": 4.5,
+      "challengerReturn": 4.5,
+      "avgProgressMeters": 46
+    }
+  ],
+  "updatedAtIso": "2026-12-17T14:56:34.048Z",
+  "summary": {
+    "explorationPct": 5,
+    "knowledgePct": 95,
+    "activeSkillsCount": 88,
+    "gapDashPct": 5,
+    "iceControlPct": 99,
+    "hazardWaitPct": 88,
+    "sprintPct": 1,
+    "dashBridgePct": 47,
+    "frontlineTrapPct": 49,
+    "waterDeathPct": 100,
+    "trapDeathPct": 0,
+    "totalDeaths": 140,
+    "avgProgressPct": 52,
+    "topCards": [
+      {
+        "kind": "mine_1x1",
+        "name": "Mayın",
+        "advantage": 0.43,
+        "winRatePct": 17
+      },
+      {
+        "kind": "moving_2x2",
+        "name": "Hareketli Blok",
+        "advantage": 0.37,
+        "winRatePct": 2
+      },
+      {
+        "kind": "ice_4x4",
+        "name": "Kayan Blok",
+        "advantage": 0.2,
+        "winRatePct": 9
+      }
+    ],
+    "insights": [
+      "Bilgi %95 · Ort. ilerleme 23.0m (%52) · Lig Havuzu 4/4.",
+      "Öne çıkan taktik: Buz Kontrolü (%99) (avantaj tabanlı A2C)."
+    ]
+  }
+}
